@@ -564,5 +564,8 @@ End of LASTMEM. Update this file when you ship anything material. It's committed
 - User authorized commit, push, and production deployment of the 108-strategy page and reviewed refinements. Simplified effort guidance to "Ringan: bisa dikerjakan sendiri. Menengah: perlu persiapan. Intensif: perlu bantuan tim."
 - Final production build passed across 54 routes; data integrity confirmed 108 unique strategies in 12 chapters. Release targets the existing `abayuworks` Vercel project and `adityabayu.com` through the `main` Git integration.
 
+## Session VX716 · 2026-11-06
+- Updated `/dal/` pricing to Rp1.997.000 from Rp2.997.000 and routed both primary DAL CTAs to the supplied Lynk.id checkout. Local change only.
+
 
 

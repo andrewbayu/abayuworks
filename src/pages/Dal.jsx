@@ -88,7 +88,7 @@ export default function Dal() {
               Digital Advantage Lab is a two-session business diagnostic that shows you what level your business is at, what is holding it back, and which three actions will create the clearest path forward.
             </p>
             <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
-              <a href="/dal-apply/" className={ctaClass}>
+              <a href="http://lynk.id/growthlab/9dyp1y1pg664/checkout" className={ctaClass}>
                 Apply for your 60-minute diagnostic <span aria-hidden>→</span>
               </a>
               <span className="text-sm text-faint">For founders and decision-makers.</span>
@@ -254,10 +254,10 @@ export default function Dal() {
             </motion.div>
             <motion.div variants={fadeUp} className="mt-8 grid gap-4 md:grid-cols-2">
               <div className="card p-7 sm:p-8">
-                <p className="eyebrow">International</p>
-                <p className="mt-5 font-display text-4xl font-semibold text-faint line-through">USD 499</p>
-                <p className="mt-2 font-display text-5xl font-semibold text-blue">USD 199</p>
-                <p className="mt-3 text-sm text-muted">Promotional rate for the complete Digital Advantage Lab.</p>
+                <p className="eyebrow">Investasi</p>
+                <p className="mt-5 font-display text-4xl font-semibold text-faint line-through">Rp2.997.000</p>
+                <p className="mt-2 font-display text-5xl font-semibold text-blue">Rp1.997.000</p>
+                <p className="mt-3 text-sm text-muted">Harga promo untuk program Digital Advantage Lab lengkap.</p>
               </div>
             </motion.div>
           </motion.section>
@@ -271,7 +271,7 @@ export default function Dal() {
               Apply for the complete Digital Advantage Lab. Start with the brief, complete the two sessions, and leave with your current level, your three key actionables, and a strategic PDF report.
             </motion.p>
             <motion.div variants={fadeUp} className="mt-8">
-              <a href="/dal-apply/" className={ctaClass}>
+              <a href="http://lynk.id/growthlab/9dyp1y1pg664/checkout" className={ctaClass}>
                 Apply for a Private Diagnostic <span aria-hidden>→</span>
               </a>
             </motion.div>
