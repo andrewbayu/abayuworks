@@ -7,6 +7,7 @@ export const meta = {
   title: 'How to Win in 2027: A Practical Guide to Profitable Marketing and Scaling',
   titleId: 'How to Win in 2027: Panduan Marketing Profitable dan Persiapan Scaling',
   shortTitle: 'The 2027 profitable marketing guide',
+  img: 'https://storage.googleapis.com/bluestark_explorer/how%20to%20win%202027.png',
   category: 'Marketing Strategy · Scaling', kind: 'Framework',
   date: '2026-11-26', dateLabel: 'November 2026',
   summary: 'Prepare your offer, content routes, campaigns, CRM, measurement, and retention for 2027. Includes an interactive campaign simulator and readiness checklist.',
